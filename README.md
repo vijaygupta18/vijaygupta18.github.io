@@ -97,8 +97,7 @@ vijaygupta18.github.io/
 │   └── indexV5.js      # V5 scripts (archived)
 └── images/
     ├── profile.jpg
-    ├── profile2.jpg
-    └── Vijay2025.pdf
+    └── profile2.jpg
 ```
 
 ---
