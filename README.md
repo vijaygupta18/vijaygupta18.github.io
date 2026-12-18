@@ -1,6 +1,6 @@
 # vijaygupta18.github.io
 
-Personal portfolio of **Vijay Gupta** — Backend Engineer at Juspay (NammaYatri).
+Personal portfolio of **Vijay Gupta** — Software Development Engineer II at Slice, previously Juspay (NammaYatri).
 
 [![Live](https://img.shields.io/badge/Live-vijaygupta18.github.io-c8ff00?style=flat-square&labelColor=0e0e0e)](https://vijaygupta18.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vijaygupta18-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/vijaygupta18)
@@ -30,7 +30,14 @@ Fonts        Instrument Serif · DM Sans · JetBrains Mono
 
 ## Experience
 
-**Juspay — NammaYatri** · SDE · May 2023 – Present
+**Slice** · SDE-II · Sep 2026 – Present
+
+- Centralized On-Call Issue Management Platform: incidents, ownership, resolution status, investigation threads
+- Bill Payment architecture redesign: reusable workflows, standardized category integrations
+- Redis consolidation into a dedicated caching layer
+- PII Redaction Middleware: auto-masks sensitive customer data in logs
+
+**Juspay — NammaYatri** · SDE-II · May 2023 – Sep 2026
 
 - KV storage framework (Redis): DB cost ↓ 40%
 - Redis → Valkey + zstd compression: memory ↓ 50%

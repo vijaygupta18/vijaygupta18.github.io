@@ -1138,7 +1138,7 @@
     const ua = navigator.userAgent || '';
     const isIOS = (/iP(ad|hone|od)/.test(ua) && !window.MSStream)
                || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); // iPadOS Safari
-    const resumeUrl = 'images/VijayGupta_Resume.pdf';
+    const resumeUrl = 'https://drive.google.com/file/d/1dboN1EauDDZvd60szbP7yYI_sFSHPnPb/view?usp=sharing';
 
     let trap = null;
 

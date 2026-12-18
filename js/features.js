@@ -103,8 +103,8 @@
         line('<span class="tc-accent">VIJAY GUPTA</span>');
         sep();
         const facts = [
-          ['role',     'Software Development Engineer @ Juspay'],
-          ['product',  'NammaYatri — 200K+ rides/day, 5M+ daily transactions'],
+          ['role',     'Software Development Engineer II @ Slice'],
+          ['previous', 'Juspay — NammaYatri (200K+ rides/day, 5M+ daily txns)'],
           ['location', 'Bengaluru, India'],
           ['email',    'vijayrauniyar1818@gmail.com'],
           ['github',   'github.com/vijaygupta18'],
@@ -184,12 +184,26 @@
 
       experience() {
         // scrollToSection('#experience');
+        /* ── Slice ── */
+        line(
+          '  <span class="tc-accent">Slice</span>' +
+          '  <span class="tc-muted">Sep 2026 – Present</span>'
+        );
+        line('  <span class="tc-muted">Software Development Engineer II · Bengaluru</span>');
+        sep('·');
+        line('  <span class="tc-border">→</span> Centralized <span class="tc-accent">On-Call Issue Management Platform</span>');
+        line('  <span class="tc-border">→</span> Redesigned <span class="tc-accent">Bill Payment</span> architecture with reusable workflows');
+        line('  <span class="tc-border">→</span> Led <span class="tc-accent">Redis consolidation</span> into a dedicated caching layer');
+        line('  <span class="tc-border">→</span> <span class="tc-accent">PII Redaction Middleware</span> masking sensitive data in logs');
+        sep('·');
+        blank();
+
         /* ── Juspay ── */
         line(
           '  <span class="tc-accent">Juspay — NammaYatri</span>' +
-          '  <span class="tc-muted">May 2023 – Present</span>'
+          '  <span class="tc-muted">May 2023 – Sep 2026</span>'
         );
-        line('  <span class="tc-muted">Software Development Engineer · Bengaluru</span>');
+        line('  <span class="tc-muted">Software Development Engineer II · Bengaluru</span>');
         sep('·');
         line('  <span class="tc-key">Architecture &amp; Scale</span>');
         line('  <span class="tc-border">→</span> Multimodal transport: real-time GPS across <span class="tc-accent">3 cities</span>, <span class="tc-accent">10K+ DAU</span>');
@@ -335,7 +349,8 @@
 
       'git log'() {
         [
-          ['c8ff00', 'HEAD → main', 'May 2023 → Present', 'feat: distributed systems @ Juspay/NammaYatri'],
+          ['f5a623', 'HEAD → main', 'Sep 2026 → Present', 'feat: SDE II @ Slice'],
+          ['c8ff00', '',            'May 2023 – Sep 2026', 'feat: distributed systems @ Juspay/NammaYatri'],
           ['8db800', '',            'Jun 2022 – Apr 2023', 'feat: backend engineer @ Vahan'],
           ['161616', '',            'Aug 2018',            'init: B.Tech IT @ KNIT Sultanpur'],
         ].forEach(([hash, ref, date, msg]) => {
